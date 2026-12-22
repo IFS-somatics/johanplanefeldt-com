@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Johan Planefeldt | Director of Photography | Berlin • Scandinavia</title>
+<meta name="description" content="Award-winning Director of Photography. Cinematographer specializing in narrative, commercial, and dance cinema with a directorial eye for storytelling. Your Kameramann in Berlin, Stockhom and Göteborg for high-end commercials, short films, dance and music videos.">
+    <meta property="og:title" content="Contact Johan Planefeldt | Director of Photography">
+    <meta property="og:description" content="Director of Photography Johan Planefeldt | High-end commercials, short films, and music videos.">
+<meta property="og:image" content="https://johanplanefeldt.com/film-preview.jpg">
+<meta property="og:url" content="https://johanplanefeldt.com/">
+<link rel="canonical" href="https://johanplanefeldt.com/" />
+<link rel="stylesheet" type="text/css" href="shadowbox/shadowbox.css">
+<style type="text/css">
+/* --- 1. DESKTOP DEFAULT STYLES --- */
+body {
+    background-color: #000;
+    background-image: url(bak2.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    text-align: left;
+    background-attachment: fixed;
+    color: #D6D6D6;
+    margin: 0;
+    padding: 0;
+}
+.main {
+	font-size: 12px;
+	color: #666;
+}
+.xx {
+	font-family: Verdana, Geneva, sans-serif;
+}
+/* This removes the "alphabet" spacing from images */
+td img {
+    display: block;
+}
+
+#menu-container { display: none !important; }
+/* Always hide mobile nav on desktop */
+#mobile-nav {
+    display: none !important;
+}
+
+/* --- 2. MOBILE & TABLET STYLES --- */
+@media only screen and (max-width: 1024px) {
+    #menu-container {
+        display: block !important;
+    }
+    /* 1. The Floating Button */
+    #menu-button {
+        position: fixed;
+        top: 15px;
+        right: 15px;
+        width: 45px;
+        height: 45px;
+        background: rgba(0, 0, 0, 0.6);
+        color: white;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 22px;
+        z-index: 10001;
+    }
+
+    /* 2. The Top-Down Compact Menu */
+    #mobile-menu {
+        position: fixed;
+        top: -300px; /* Start hidden above the screen */
+        left: 0;
+        width: 100%;
+        height: auto; /* Not full screen */
+        background: rgba(10, 10, 10, 0.98);
+        padding: 60px 0 30px 0; /* Space for the button and links */
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px; /* Compact spacing */
+        transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        z-index: 10000;
+        border-bottom: 1px solid #333;
+    }
+
+    /* When active, slide down */
+    #mobile-menu.active {
+        transform: translateY(300px); /* Moves it into view */
+    }
+
+    /* 3. Match the Title Typeface */
+    #mobile-menu a {
+        color: #D6D6D6;
+        text-decoration: none;
+        /* Matches your main site font exactly */
+        font-family: 'Helvetica Neue', Arial, sans-serif; 
+        font-size: 14px;
+        font-weight: 400;
+        text-transform: uppercase;
+        letter-spacing: 3px; /* Cinematic spacing */
+        opacity: 0.9;
+    }
+
+/* 1. Re-adjust Body spacing */
+    body {
+        padding-top: 5px !important; /* Reduced from 60px to move everything up */
+        background-size: cover !important;
+    }
+
+  /* 1. Reset the Table for Mobile */
+    table, tbody {
+        display: flex !important;
+        flex-direction: column !important;
+        width: 100% !important;
+    }
+
+    /* 2. THE NAME & LINE (Keep this visible and centered) */
+    tr:has(a[href="index.html"]) {
+        order: 1 !important;
+        display: block !important;
+        width: 100% !important;
+        margin-bottom: 0 !important;
+        padding-bottom: 0 !important;
+    }
+
+/* 1. Target the row and force it to have NO height of its own */
+    tr:has(video), tr:has(#portfolioVideo) {
+        order: 2 !important;
+        display: block !important;
+        height: auto !important;
+        margin-top: -45px !important; /* The 'Sledgehammer' pull */
+        padding: 0 !important;
+    }
+
+    /* 2. Target the cell inside that row */
+    tr:has(video) td, tr:has(#portfolioVideo) td {
+        padding-top: 0 !important;
+        padding-bottom: 0 !important;
+        line-height: 0 !important;
+    }
+/* Add a line under the video cell on desktop */
+tr:has(video) td, 
+tr:has(#portfolioVideo) td {
+    border-bottom: 1px solid #FFFFFF !important;
+    padding-bottom: 9px !important; /* Space between video and the line */
+    margin-bottom: 30px !important; /* Space after the line before the next content */
+}
+    /* 3. Target the video element itself */
+    video, #portfolioVideo {
+        display: block !important;
+        margin-top: 0 !important;
+        position: relative;
+        top: 0; /* You can even try top: -20px if margin-top fails */
+    }
+
+    /* 4. PROTECT THE TEXT (Ensure the header doesn't disappear) */
+    .header-container, div[style*="border-bottom"] {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        width: 100% !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+    }
+
+    /* 5. KILL ONLY THE EMPTY SPACER ROWS */
+    /* This only hides rows that are truly empty (no links, no text, no images) */
+    tr:not(:has(a)):not(:has(img)):not(:has(video)):not(:has(span)) {
+        display: none !important;
+    }
+
+    /* 6. Everything else falls below */
+    tr {
+        order: 3;
+    }
+
+    /* REORDERING: Move Video to top, Name to second */
+    table, tbody {
+        display: flex !important;
+        flex-direction: column !important;
+        width: 100% !important;
+    }
+
+    
+/* 4. Remove the dash on mobile while keeping it on desktop */
+    .header-container span, div[style*="flex"] span {
+        display: block !important;
+        margin-top: 0px !important;
+        margin-bottom: 0px !important;
+        font-size: 11px !important;
+    }   
+    /* 1. Make the Header Row "Sticky" */
+    tr:has(a[href="index.html"]) {
+        position: -webkit-sticky; /* Support for Safari */
+        position: sticky;
+        top: 0;
+        z-index: 9999; /* Keeps it above the scrolling images */
+        background-color: #000; /* Important: Prevents images from showing through the text */
+        width: 100% !important;
+        display: block !important;
+    }
+
+
+
+    /* 3. Add a little buffer to the body so the video doesn't hide behind the sticky header immediately */
+    body {
+        padding-top: 0 !important;
+    }
+        /* 2. Remove any remaining gaps in the Video Row */
+    tr:has(video), tr:has(#portfolioVideo) {
+        order: 2 !important;
+        margin-top: -5px !important; /* Negative margin pulls the video UP */
+        line-height: 0 !important;   /* Collapses white space gaps */
+        padding-top: 0 !important;
+    }
+
+    /* 3. Ensure the video element itself has no margin */
+    video, #portfolioVideo, .video-js {
+        margin-top: 0 !important;
+        vertical-align: top !important;
+    }
+        
+        /* This hides the first character (the dash) only on mobile */{
+        display: inline-block;
+        position: relative;
+        padding-left: 0;
+    }
+/* Move the Subtitle to its own line and add a gap under it */
+    .header-container span, div[style*="flex"] span {
+        display: block !important;
+        margin-top: 5px !important;
+        margin-bottom: 10px !important; /* Increase this number to add more space */
+        font-size: 11px !important;
+        letter-spacing: 2px !important;
+        text-transform: uppercase;
+    }
+    .header-container span::first-letter, div[style*="flex"] span::first-letter {
+        color: transparent !important; /* Makes the dash invisible */
+        margin-right: -8px !important; /* Pulls the text back to the center */
+    }
+    /* Name Header Row -> Order 2 */
+    tr:has(.header-container), tr:has(a[href="index.html"]) {
+        order: 2 !important;
+        margin-top: 0px !important;
+    }
+
+    /* Rest of the Content -> Order 3 */
+    tr {
+        order: 3;
+        display: block !important;
+        width: 100% !important;
+    }
+
+    /* GRID FIXES */
+    td[width="50%"] { display: none !important; }
+    
+    td {
+        display: block !important;
+        width: 100% !important;
+        text-align: center !important;
+        padding: 4px 0 !important;
+    }
+
+    /* HEADER TEXT REFINEMENT */
+    .header-container, div[style*="flex"] {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        width: 100% !important;
+    }
+/* Target the Name specifically */
+    tr:has(.header-container) a, 
+    a[href="index.html"] {
+        font-size: 16px !important; /* Change this number to adjust size */
+        letter-spacing: 2px !important; /* Space between letters */
+        text-decoration: none !important;
+        display: inline-block !important;
+        padding: 0px 0 !important;
+    }
+    .header-container span, div[style*="flex"] span {
+        display: block !important;
+        margin-top: 5px !important;
+        font-size: 12px !important;
+        letter-spacing: 3px !important; /* Space between letters */
+    }
+    /* 5. Sync Category Titles with Menu Text Color */
+    div[style*="color: #999"], 
+    #short-films, 
+    #cinematography, 
+    #commercials, 
+    #music-videos {
+        color: #D6D6D6 !important;  /* Matches your mobile menu links exactly */
+        font-size: 13px !important;
+        letter-spacing: 3px !important;
+        text-transform: uppercase !important;
+        padding: 10px 0 5px 0 !important;
+        background: transparent !important;
+        width: 100% !important;
+        text-align: center !important;
+        opacity: 0.9; /* Optional: gives it that slightly muted look from the menu */
+    }
+/* Adjust the jump-to position for category titles */
+    #short-films, 
+    #cinematography, 
+    #commercials, 
+    #music-videos {
+        /* A smaller number moves the text HIGHER UP the screen */
+        /* A larger number pushes it FURTHER DOWN */
+        scroll-margin-top: 100px !important; 
+    }
+    /* Removes "About/Contact" from the name bar on mobile */
+    .header-container div:last-child, div[style*="flex"] div:last-child {
+        display: none !important;
+    }
+
+   /* 5. Fix the Titles (Short Films, etc.) */
+    div[style*="color: #999"] {
+        font-size: 14px !important;
+        padding: 5px 0 !important;   /* Tighter vertical padding */
+        background: transparent !important; /* Removes the greyish background */
+        width: 100% !important;
+        margin-top: -10px !important; /* Negative margin pulls it closer to the video */
+        text-align: center !important;
+    }
+
+    /* Target the specific ID for Short Films to ensure it moves up */
+    #short-films {
+        margin-top: -20px !important; /* Even higher if needed */
+        padding-top: 0 !important;
+    }
+
+    /* THUMBNAILS (Real resolution, centered, tight spacing) */
+    img {
+    /* 1. Prevent stretching */
+        width: 242px !important; 
+        
+        /* 2. Prevent the browser from 'smoothing' the pixels */
+        image-rendering: -webkit-optimize-contrast !important;
+        image-rendering: crisp-edges !important;
+        display: block !important;
+        margin: 3px auto !important; /* Adjusted margin for better spacing */
+    }
+
+    img[src="transparent.png"] { display: none !important; }
+
+    /* ANCHOR LINKS SCROLL OFFSET */
+    #short-films, #cinematography, #commercials, #music-videos {
+        scroll-margin-top: 70px; 
+    }
+}
+</style>
+<script type="text/javascript">
+/* This function was missing in your last paste - add it to your scripts! */
+function toggleMenu() {
+    var menu = document.getElementById("mobile-menu");
+    var btn = document.getElementById("menu-button");
+    menu.classList.toggle("active");
+    btn.innerHTML = menu.classList.contains("active") ? "✕" : "☰";
+}
+</script>
+
+<script type="text/javascript" src="shadowbox/shadowbox.js"></script>
+<script type="text/javascript">
+Shadowbox.init({
+    language: 'en',
+    players:  ['img', 'swf', 'flv', 'iframe'],
+    // This runs when any video opens
+    onOpen: function() {
+        var bgVideo = document.getElementById('portfolioVideo');
+        if (bgVideo) { bgVideo.pause(); }
+    },
+    // This runs when the lightbox is closed
+    onClose: function() {
+        var bgVideo = document.getElementById('portfolioVideo');
+        if (bgVideo) { bgVideo.play(); }
+    }
+});
+</script>
+<script type="text/javascript">
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Johan Planefeldt",
+"jobTitle": "Director of Photography",
+  "url": "https://johanplanefeldt.com",
+  "sameAs": [
+    "https://instagram.com/johanplanefeldt.dop"
+  ],
+  "description": "Award-winning Swedish director of Photography with a background in fine arts, specializing in strong visual language and embodiment.",
+  "knowsAbout": [
+    "Cinematography", 
+    "Kameramann",
+    "Filmfotograf",
+    "Film Directing", 
+    "Commercial Production",
+    "Music Video Visuals",
+    "Bildgestaltung",
+    "Director of Photography",
+    "Visual Arts",
+    "Camera Operating",
+    "Creative Direction",
+    "Berlin Film Production",
+    "Swedish Filmmaking",
+    "Videography", 
+    "Editing",
+    "Color Grading",
+    "Somatic Movement"
+  ],
+  "hasCredential": {
+    "@type": "EducationalOccupationalCredential",
+    "name": "Berlinale Talents Alumnus"
+  }
+}
+</script>
+</head>
+
+<body onload="MM_preloadImages('yourdirtyx.jpg','intouchx.jpg','ballsx.jpg','spitthunderx.jpg','incubusx.jpg','agishegrex.jpg','gulagx.jpg','lecutx.jpg','passatax.jpg','freakshow2x.jpg','notrufaidsx.jpg','notrudauto2x.jpg','notrufdrugx.jpg','urbantvx.jpg','pilatesx.jpg','snowx.jpg','miradasx.jpg','lungex.jpg','mijo2x.jpg','bonniex.jpg','dolly2x.jpg','2015x.jpg','wozzeckx.jpg','kiani3s.jpg','kiani1s.jpg','kiani2s.jpg','closetx.jpg','balletts.jpg')">
+<div id="menu-container">
+    <div id="menu-button" onclick="toggleMenu()">☰</div>
+    <nav id="mobile-menu">
+        <a href="#short-films" onclick="toggleMenu()">Narrative / Dance</a>
+        <a href="#cinematography" onclick="toggleMenu()">Cinematography</a>
+        <a href="#commercials" onclick="toggleMenu()">TV / Commercial</a>
+        <a href="#music-videos" onclick="toggleMenu()">Music Videos</a>
+        <a href="contact.html">About / Contact</a>
+    </nav>
+</div>
+<p>&nbsp; </p>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td width="50%" height="80">&nbsp;</td>
+    <td width="1107" align="left" valign="bottom">
+      <div style="display: flex; justify-content: space-between; align-items: center; width: 980px; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 13px; letter-spacing: 0.15em; color: #ffffff; text-transform: uppercase; border-bottom: 1px solid #ffffff; padding-bottom: 2px; margin-bottom: 5px;">
+          <div style="font-weight: 900;">
+             <a href="index.html" style="text-decoration: none; color: #ffffff;">JOHAN PLANEFELDT</a> <span style="font-weight: 400; font-size: 12px; opacity: 0.8;">- Director of Photography</span>
+          </div>
+          <div style="font-weight: 400;">
+              <a href="contact.html" style="text-decoration: none; color: #ffffff;">ABOUT / CONTACT</a> 
+              
+          </div>
+      </div>
+    </td>
+    <td width="50%">&nbsp;</td>
+  </tr>
+     <tr>
+    <td width="50%" height="69">&nbsp;</td>
+ <td style="padding: 0; line-height: 0;">
+  <video 
+    id="portfolioVideo"
+    width="100%" 
+    height="auto" 
+    muted 
+    loop 
+    playsinline 
+    poster="showreeltop.jpg" 
+    onmouseover="this.controls=true" 
+    onmouseout="this.controls=false"
+    style="display: block; width: 100%; cursor: pointer;">
+    <source src="showreel9_3.mp4" type="video/mp4">
+  </video>
+
+  <script>
+    (function() {
+        var video = document.getElementById('portfolioVideo');
+        
+        // Desktop/Laptop Logic
+        if (window.innerWidth >= 1024) {
+            video.preload = "auto";
+            video.autoplay = true;
+            // Ensure controls stay off initially for the clean look
+            video.controls = false; 
+            video.play();
+        } 
+        // Mobile/Tablet Logic
+        else {
+            video.preload = "none";
+            video.autoplay = false;
+            // On mobile, keep controls visible once they play so they can pause with their thumb
+            video.onclick = function() {
+                if (video.paused) {
+                    video.play();
+                    video.controls = true;
+                } else {
+                    video.pause();
+                }
+            };
+        }
+    })();
+  </script>
+</td>
+    <td width="50%">&nbsp;</td>
+  </tr>
+
+<tr>
+    <td>&nbsp;</td>
+    <td><div align="left">
+      <table width="100%" border="0" cellspacing="0" cellpadding="0">
+       
+        <tr> 
+          </tr>
+         <td width="242"><div id="short-films" style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 400; letter-spacing: 0.15em; color: #999; text-transform: uppercase; padding-bottom: 4px; padding-top: 9px; text-align: center;">
+        NARRATIVE / DANCE
+    </div>
+    <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('bImagea3jog','','jogx.jpg',1)" rel="shadowbox;width=1080;height=608;" title="The Jog" href="https://www.youtube.com/embed/djSjZOVF6wA?cc_load_policy=3; showinfo=0">
+        <img src="jog.jpg" alt="The Jog - Short Film directed by Johan Planefeldt" name="bImagea3jog" width="242" height="135" id="bImage3jog" border="0" />
+    </a><img src="transparent.png" alt="" width="242" height="4" />
+    
+    <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('qqmagea3jog','','viscerax.jpg',1)" rel="shadowbox;width=1080;height=461;" title="Viscera" href="https://www.youtube.com/embed/Mtpl-6ae_pE?cc_load_policy=3; showinfo=0">
+        <img src="viscera.jpg" alt="Viscera - Experimental short film by Johan Planefeldt" name="qqmagea3jog" width="242" height="135" id="qqmage3jog" border="0" />
+    </a><img src="transparent.png" alt="" width="242" height="4" />
+    
+    <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('wwmagea3jog','','lovex.jpg',1)" rel="shadowbox;width=1080;height=461;" title="Love" href="https://www.youtube.com/embed/5GDUqxMhMDw?cc_load_policy=3; showinfo=0">
+        <img src="love.jpg" alt="Love - Cinematic dance film directed by Johan Planefeldt" name="wwmagea3jog" width="242" height="135" id="wwmage3jog" border="0" />
+    </a><img src="transparent.png" alt="" width="242" height="4" />
+    
+    <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('bImagea3xxx','','bandax.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Bandaloop" href="https://player.vimeo.com/video/345478627?autoplay=1&muted=0&title=0&byline=0&portrait=0">
+        <img src="banda.jpg" alt="Bandaloop - Contemporary dance film direction and cinematography" name="bImagea3xxx" width="242" height="135" id="bImage3x" border="0" />
+    </a><img src="transparent.png" alt="" width="242" height="4" />
+    
+           <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Imagea3xw','','thewindx.jpg',1)" rel="shadowbox;width=1080;height=461;" title="The Wind" href="https://www.youtube.com/embed/lcNCWMNeT8o?si=zmiDDL25Voeuv-Ab" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen><img src="thewind.jpg" alt="The Wind - Award-winning Short Film & Cinematography by Johan Planefeldt" name="Imagea3xw" width="242" height="135" id="Image3x2" border="0" /></a><img src="transparent.png" width="242" height="4" />
+          
+          <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Imagea3xxx','','placess.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Place we go" href="https://player.vimeo.com/video/123092516?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="608" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="places.jpg" alt="Places We Go - Dance film by Johan Planefeldt" name="Imagea3xxx" width="242" height="135" id="Image3x" border="0" /></a><img src="transparent.png" alt="x" width="242" height="4" />
+          
+          <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Imagey3x1','','rottenx.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Rotten cats" href="https://player.vimeo.com/video/255454617?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="rotten.jpg" alt="Rotten Cats - Experimental dance film project" name="Imagey3x1" width="242" height="135" id="Image3x" border="0" /></a><img src="transparent.png" alt="x" width="242" height="4" /> 
+              
+              <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Imagey3x','','yukis.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Yuki" href="https://player.vimeo.com/video/82297098?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="yuki.jpg" alt="" name="Imagey3x" width="242" height="135" id="Image3x" border="0" /></a><img src="transparent.png" alt="x" width="242" height="4" /> 
+              
+              <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Imagex3x','','astikos.jpg',1)" rel="shadowbox;width=1080;height=608;" title="El Eterno Presente" href="https://player.vimeo.com/video/76218961?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="astiko.jpg" alt="" name="Imagex3x" width="242" height="135" id="Image3x" border="0" /></a><img src="transparent.png" alt="x" width="242" height="4" /> 
+              
+              <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image3xw','','windx.jpg',1)" rel="shadowbox;width=1080;height=608;" title="the wind" href="https://player.vimeo.com/video/72432797?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="wind.jpg" alt="" name="Image3xw" width="242" height="135" id="Image3x" border="0" /></a><img src="transparent.png" alt="x" width="242" height="4" /> 
+              
+              <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image5112','','day6x.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Day 6" href="https://player.vimeo.com/video/63281952?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="day6.jpg" alt="" name="Image5112" width="242" height="135" id="Image5112" border="0" /></a><img src="transparent.png" alt="x" width="242" height="4" /> 
+              
+              <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image511','','lajkax.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Lajka" href="https://player.vimeo.com/video/56512700?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="lajka.jpg" alt="" name="Image511" width="242" height="135" id="Image511" border="0" /></a><img src="transparent.png" width="242" height="4" />
+              
+            <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image522','','artichokex.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Artichoke Heart" href="https://player.vimeo.com/video/58393073?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="artichoke.jpg" alt="" name="Image522" width="242" height="135" id="Image522" border="0" /></a><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image533','','intouchx.jpg',1)" rel="shadowbox;width=1080;height=608;" title="In touch" href="https://player.vimeo.com/video/42277619?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="intouch.jpg" alt="" name="Image533" width="242" height="135" id="Image533" border="0" /></a><img src="transparent.png" width="242" height="4" /><img src="transparent.png" width="242" height="4" /><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image55','','incubusx.jpg',1)" href="incubus.html"><img src="incubus.jpg" name="Image55" width="242" height="135" border="0" id="Image55" /></a><img src="transparent.png" width="242" height="4" /><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image56','','agishegrex.jpg',1)" rel="shadowbox;width=1080;height=461;" title="Agishegre" href="https://player.vimeo.com/video/13124927?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="agishegre.jpg" name="Image56" width="242" height="135" border="0" id="Image56" /></a><img src="transparent.png" width="242" height="4" /><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image57','','gulagx.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Eau de Gulag" href="https://player.vimeo.com/video/22899883?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="gulag.jpg" name="Image57" width="242" height="135" border="0" id="Image57" /></a><img src="transparent.png" width="242" height="4" /><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image51','','ballsx.jpg',1)" rel="shadowbox;width=1080;height=608;" title="A Ball's Tale" href="https://player.vimeo.com/video/23214386?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="balls.jpg" name="Image51" width="242" height="135" border="0" id="Image51" /></a><img src="transparent.png" width="242" height="4" /><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image52','','yourdirtyx.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Your Dirty Mind" href="https://player.vimeo.com/video/22903822?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="yourdirty.jpg" name="Image52" width="242" height="135" border="0" id="Image52" /></a><img src="transparent.png" width="242" height="4" /><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image582','','lecutx.jpg',1)" rel="shadowbox;height=1080;height=608" title="Le Cut"  href="film/le-cut.flv"><img src="lecut.jpg" name="Image582" width="242" height="135" border="0" id="Image58" /></a><img src="transparent.png" width="242" height="4" /><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image59','','passatax.jpg',1)" rel="shadowbox;height=1080;height=608" title="Passata di Tomata" href="film/passata-di-tomata.flv"><img src="passata.jpg" name="Image59" width="242" height="135" border="0" id="Image59" /></a><img src="transparent.png" width="242" height="4" /><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image581','','porridgex.jpg',1)" rel="shadowbox;height=450;width=600" title="Cooking with Pizza n' Funk"  href="film/cookingwithpnf.flv"><img src="porridge.jpg" name="Image581" width="242" height="135" border="0" id="Image58" /></a><img src="transparent.png" width="242" height="4" /> <div style="height: 100px;" class="mobile-only-spacer"></div>           </p></td>
+          <td align="left" valign="top">&nbsp;</td>
+          <td width="242" align="left" valign="top">
+              <div id="cinematography" style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 400; letter-spacing: 0.15em; color: #999; text-transform: uppercase; padding-bottom: 4px; padding-top: 9px; text-align: center;">
+        CINEMATOGRAPHY
+    </div>
+          
+                    <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Imagex60bbb','','reel24x.jpg',1)"  rel="shadowbox;width=1080;height=608;" title="Showreel 2024" href="https://www.youtube.com/embed/xYFW7CHttlQ?cc_load_policy=3; showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen><img src="reel24.jpg" alt="Johan Planefeldt - Showreel 2024 - Kameramann & Director of Photography Berlin, Göteborg & Stockholm" name="Imagex60bbb" width="242" height="135" border="0" id="Imagex60bbb" /></a><img src="transparent.png" width="242" height="4" />
+                    <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Imagex60bb','','dancex.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Dance Showreel 2024" href="https://www.youtube.com/embed/xN-tsi0bO8s?cc_load_policy=3; showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen><img src="dance.jpg" alt="Dance film and movement cinematography reel" name="Imagex60bb" width="242" height="135" border="0" id="Imagex60bb" /></a><img src="transparent.png" width="242" height="4" />
+                    
+                    <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Imagex60b','','kiani1s.jpg',1)" rel="shadowbox;width=1080;height=461;" title="Catacoustic Flesh trailer #1" href="https://player.vimeo.com/video/270896582?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="kiani1.jpg" alt="Catacoustic Flesh Trailer for Kiani del Valle - Cinematography by Johan Planefeldt" name="Imagex60b" width="242" height="135" border="0" id="Imagex60b" /></a>
+                    
+                    
+                    <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Imagex60a','','kiani2s.jpg',1)" rel="shadowbox;width=1080;height=461;" title="Catacoustic Flesh trailer #2" href="https://player.vimeo.com/video/272032983?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="transparent.png" width="242" height="4" /></a><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Imagex60a','','kiani2s.jpg',1)" rel="shadowbox;width=1080;height=461;" title="Catacoustic Flesh trailer #2" href="https://player.vimeo.com/video/272032983?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="kiani2.jpg" alt="Catacoustic Flesh Trailer for Kiani del Valle - Cinematography by Johan Planefeldt" name="Imagex60a" width="242" height="135" border="0" id="Imagex60a" /><img src="transparent.png" width="242" height="4" /></a><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image211s','','2015x.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Cinematography Showreel 2017" href="https://player.vimeo.com/video/309859691?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="2015.jpg" alt="Johan Planefeldt - Director of Photography Showreel" name="Image211s" width="242" height="135" id="Image3" border="0" /></a><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Imagex60a','','kiani2s.jpg',1)" rel="shadowbox;width=1080;height=461;" title="Catacoustic Flesh trailer #2" href="https://player.vimeo.com/video/272032983?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen></a><img src="transparent.png" width="242" height="4" /><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image211s1','','wozzeckx.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Wozzeck - opera visuals" href="https://player.vimeo.com/video/264226537?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="wozzeck.jpg" alt="Wozzeck Opera Visuals - Cinematography by Johan Planefeldt" name="Image211s1" width="242" height="135" id="Image4" border="0" /></a><img src="transparent.png" alt="" width="242" height="4" />
+          <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image211q','','showreelx.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Cinematography Showreel 2013" href="https://player.vimeo.com/video/59604106?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="showreel.jpg" alt="" name="Image211q" width="242" height="135" id="Image211" border="0" /></a><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image68','','miradasx.jpg',1)" href="about1x.jpg" title="About, part 1" rel="shadowbox;options={handleOversize:'drag'};height=1949;width=600"><img src="transparent.png" alt="" width="242" height="4" /></a>   
+          
+         <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image21','','intouchx.jpg',1)" rel="shadowbox;width=600;height=338;" title="In touch" href="https://player.vimeo.com/video/42277619&amp;server=vimeo.com&amp;show_title=1&amp;show_byline=1&amp;autoplay=1"><img src="transparent.png" alt="" width="242" height="4" /></a><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image68','','miradasx.jpg',1)" href="about1x.jpg" title="About, part 1" rel="shadowbox;options={handleOversize:'drag'};height=1949;width=600"></a><img src="transparent.png" width="242" height="4" /><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image67','','snowx.jpg',1)" href="about2x.jpg" title="About, part 2" rel="shadowbox;options={handleOversize:'drag'};height=832;width=600"><img src="transparent.png" alt="" width="242" height="4" /></a><img src="transparent.png" width="242" height="4" />
+            <p>&nbsp;</p>
+            <p>&nbsp;</p>
+            <p>&nbsp;</p>
+          </td>
+          <td align="left" valign="top">&nbsp;</td>
+          <td width="241"  valign="top">
+			  <div id="commercials" style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 400; letter-spacing: 0.15em; color: #999; text-transform: uppercase; padding-bottom: 4px; padding-top: 9px; text-align: center;">
+        TV / COMMERCIAL
+    </div>
+			  <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('fredImagex601xx','','fbx.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Facebook, Connectivity - Video ad" href="https://www.youtube.com/embed/6IIWoRpQiR8?cc_load_policy=3; showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen><img src="fb.jpg" alt="Facebook Connectivity Commercial - Director of Photography Johan Planefeldt" name="fredImagex601xx" width="242" height="135" border="0" id="fredImagex601xx" /><img src="transparent.png" width="242" height="4" /></a>
+			  
+			  <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Imagex60911','','closetx.jpg',1)" rel="shadowbox;width=1080;height=608;" title="European Commission - Media Literacy Week 2019 - Trailer" href="https://player.vimeo.com/video/323666542?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="closet.jpg" alt="European Commission - Media Literacy Week 2019 - shot by Johan Planefeldt" name="Imagex60911" width="242" height="135" border="0" id="Imagex60911" /></a><img src="transparent.png" alt="" width="242" height="4" /><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Imagex360a','','kiani3s.jpg',1)" rel="shadowbox;width=1080;height=461;" title="Catacoustic Flesh trailer #3" href="https://player.vimeo.com/video/386931647?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="kiani3.jpg" name="Imagex360a" width="242" height="135" border="0" id="Imagex360a" /></a><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image211s','','2015x.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Cinematography Showreel 2017" href="https://player.vimeo.com/video/157260265?autoplay=1&amp;title=0&amp;byline=0&amp;portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen="webkitallowfullscreen" mozallowfullscreen="mozallowfullscreen" allowfullscreen="allowfullscreen"><img src="transparent.png" alt="" width="242" height="4" /></a><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('bImagex6091','','balletts.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Swedish National Ballet School ad" href="https://www.youtube.com/embed/67hk9HtfqK8?rel=0&amp;showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen><img src="ballett.jpg" alt="Swedish National Ballet School Commercial Film" name="bImagex6091" width="242" height="135" border="0" id="Imagex" /></a><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Imagex360a','','kiani3s.jpg',1)" rel="shadowbox;width=1080;height=461;" title="Catacoustic Flesh trailer #3" href="https://player.vimeo.com/video/386931647?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen></a><img src="transparent.png" width="242" height="4" /><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Imagex601','','ossx.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Riksteatern - video ad" href="https://www.youtube.com/embed/ZHBkRqp3hA8?rel=0&amp;showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen><img src="oss.jpg" alt="Riksteatern Theater Trailer - Filmed by Johan Planefeldt" name="Imagex601" width="242" height="135" border="0" id="Imagex601" /></a><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Imagex360a','','kiani3s.jpg',1)" rel="shadowbox;width=1080;height=461;" title="Catacoustic Flesh trailer #3" href="https://player.vimeo.com/video/386931647?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen></a><img src="transparent.png" width="242" height="4" /><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image601','','lungex.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Die Grüne Lunge - video ad" href="https://player.vimeo.com/video/83976533?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="lunge.jpg" alt="Die Grüne Lunge - Commercial Cinematography" name="Image601" width="242" height="135" border="0" id="Image601" /><img src="transparent.png" width="242" height="4" /></a><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Imageq601q','','carlosx.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Riksteatern - video ad" href="https://www.youtube.com/embed/JDuydfpG_Yw?rel=0&amp;showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen><img src="carlos.jpg" alt="Riksteatern Carlos Romero Cruz - Professional Video Production" name="Imageq601q" width="242" height="135" border="0" id="Imageq601q" /></a><img src="transparent.png" width="242" height="4" />
+                      
+                   <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Imageq601','','riks1x.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Riksteatern - video ad" href="https://www.youtube.com/embed/iO5gNcgQG1E?rel=0&amp;showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen><img src="riks1.jpg" name="Imageq601" width="242" height="135" border="0" id="Imageq601" /></a><img src="transparent.png" width="242" height="4" />
+            <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Imageq601e','','dimenx.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Riksteatern - video ad" href="https://www.youtube.com/embed/r9PG5eQkoq8?rel=0&amp;showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen><img src="dimen.jpg" name="Imageq601e" width="242" height="135" border="0" id="Imageq601e" /></a><img src="transparent.png" width="242" height="4" />
+          
+           <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Imageqqq601','','heikax.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Riksteatern - video ad" href="https://www.youtube.com/embed/eorIUTvijAc?rel=0&amp;showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen><img src="heika.jpg" alt="Riksteatern Heika - Theater Promo Video" name="Imageqqq601" width="242" height="135" border="0" id="Imageqqq601" /></a><img src="transparent.png" width="242" height="4" />
+          
+          <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Imageqq601','','riksx.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Riksteatern - video ad" href="https://www.youtube.com/embed/qilX5qaYEHw?rel=0&amp;showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen><img src="riks.jpg" name="Imageqq601" width="242" height="135" border="0" id="Imageqq601" /></a><img src="transparent.png" width="242" height="4" />
+          
+          
+          <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image60xl','','lomix.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Lomi Lomi Massage - video ad" href="https://player.vimeo.com/video/143052212?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="lomi.jpg" alt="Lomi Lomi Music Video and Promo - Directed by Johan Planefeldt name="Image60xl" width="242" height="135" id="Image2" border="0" /></a><img src="transparent.png" alt="" width="242" height="4" /> <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image60xx','','chimosax.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Chimosa - video ad" href="https://player.vimeo.com/video/84474168?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="chimosa.jpg" alt="Chimosa Martial Arts & Yoga Visuals - Filmed by Johan Planefeldt" name="Image60xx" width="242" height="135" border="0" id="Image60" /></a><img src="transparent.png" width="242" height="4" />
+          
+          <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image60w','','freakshow2x.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Notruf Deutschland Teaser" href="https://player.vimeo.com/video/60546507?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="freakshow2.jpg" name="Image60w" width="242" height="135" border="0" id="Image60" /></a><img src="transparent.png" width="242" height="4" /><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image61','','notrufaidsx.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Notruf Deutschland - episode 7" href="https://player.vimeo.com/video/44604686?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="notrufaids.jpg" name="Image61" width="242" height="135" border="0" id="Image61" /></a><img src="transparent.png" width="242" height="4" /><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image62','','notrudauto2x.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Notruf Deutschland - episode 4" href="https://player.vimeo.com/video/45209401?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="notrudauto2.jpg" name="Image62" width="242" height="135" border="0" id="Image62" /></a><img src="transparent.png" width="242" height="4" /><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image63','','notrufdrugx.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Notruf Deutschland - episode 1" href="https://player.vimeo.com/video/45426366?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="notrufdrug.jpg" name="Image63" width="242" height="135" border="0" id="Image63" /></a><img src="transparent.png" width="242" height="4" /><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image64','','urbantvx.jpg',1)" rel="shadowbox;width=1080;height=608;" title="UrbanTV ad - episode 1" href="https://player.vimeo.com/video/45429744?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="urbantvy.jpg" name="Image64" width="242" height="135" border="0" id="Image64" /></a><img src="transparent.png" width="242" height="4" /><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image65','','pilatesx.jpg',1)" href="pilatesxx.jpg" title="Pilates for young dancers" rel="shadowbox;options={handleOversize:'drag'};height=1671;width=600"><img src="pilates.jpg" name="Image65" width="242" height="135" border="0" id="Image65" /></a><img src="transparent.png" width="242" height="4" /><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Imagec','','chalmersx.jpg',1)" rel="shadowbox;height=1080;height=608" title="Chalmers ad" href="film/chalmers.flv"><img src="chalmers.jpg" name="Imagec" width="242" height="135" border="0" id="Image1" /></a><div style="height: 150px;" class="mobile-only-spacer"></div></td>
+          <td align="left" valign="top">&nbsp;</td>
+          <td width="362" align="left" valign="top">
+              <div id="music-videos" style="font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 400; letter-spacing: 0.15em; color: #999; text-transform: uppercase; padding-bottom: 4px; padding-top: 9px; text-align: center;">
+        MUSIC VIDEOS
+    </div>
+               <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('qredImagex601xx','','anax.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Ingrid Lukas. Analogue Connections - Music video" href="https://www.youtube.com/embed/SFbztieGhAM?cc_load_policy=3; showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen><img src="ana.jpg" name="redImagex601xx" width="242" height="135" border="0" id="qredImagex601xx" /><img src="transparent.png" width="242" height="4" /></a>
+              
+               <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('yredImagex601xx','','antarkticax.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Ensemble Taugenichts, ANTALBTICA - Music video" href="https://www.youtube.com/embed/urZOFIOFzz8?cc_load_policy=3; showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen><img src="antarktica.jpg" name="yredImagex601xx" width="242" height="135" border="0" id="yredImagex601xx" /><img src="transparent.png" width="242" height="4" /></a>
+              
+			  <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('redd','','redx.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Meresha, Red Headed Lover - Music video" href="https://www.youtube.com/embed/qvXJBmOlkqg?cc_load_policy=3; showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen><img src="red.jpg" name="redd" width="242" height="135" border="0" id="redd" /><img src="transparent.png" width="242" height="4" /></a>
+			  
+			  <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('2Imagex601xx','','mijo2x.jpg',1)" rel="shadowbox;width=1080;height=461;" title="Mijo, So Pretty - Music video" href="https://player.vimeo.com/video/353567565?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen><img src="mijo2.jpg" name="2Imagex601xx" width="242" height="135" border="0" id="2Imagex601xx" /><img src="transparent.png" width="242" height="4" /></a><a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Imagex609','','bonniex.jpg',1)" rel="shadowbox;width=1080;height=461;" title="I want you to die - Bonnie Li" href="https://player.vimeo.com/video/297980735?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="bonnie.jpg" name="Imagex609" width="242" height="135" border="0" id="Imagex609" /><img src="transparent.png" width="242" height="4" /></a>
+			  
+			  <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Imagex601xx','','dolly2x.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Dolly Style, L-O-V-E - Music video" href="https://www.youtube.com/embed/--Ik1cwBZys?rel=0&amp;showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen><img src="dolly2.jpg" name="Imagex601xx" width="242" height="135" border="0" id="Imagex601xx" /><img src="transparent.png" width="242" height="4" /></a>
+			  
+			  <a onmouseout="MM_swapImgRestore()" onmouseover="MM_swapImage('Image54','','spitthunderx.jpg',1)" rel="shadowbox;width=1080;height=608;" title="Spit Thunder (Krampfhaft)" href="https://player.vimeo.com/video/17348490?autoplay=1&title=0&byline=0&portrait=0" frameborder="0" width="1080" height="461" webkitallowfullscreen mozallowfullscreen allowfullscreen><img src="spitthunder.jpg" name="Image54" width="242" height="135" border="0" id="Image54" /></a></td>
+          </tr>
+        <tr>
+          <td>&nbsp;</td>
+          <td>&nbsp;</td>
+          <td>&nbsp;</td>
+          <td>&nbsp;</td>
+          <td>&nbsp;</td>
+          <td>&nbsp;</td>
+          <td>&nbsp;</td>
+          </tr>
+      </table>
+    </div></td>
+    <td>&nbsp;</td>
+  </tr>
+</table>
+
+
+<p>
+  <map name="Map" id="Map">
+    <area shape="rect" coords="851,-10,1978,34" href="contact.html" />
+  </map> 
+</p>
+<table width="980" border="0" align="center" cellpadding="0" cellspacing="0">
+  <tr>
+    <td class="xx"><span class="main">Johan Planefeldt is a Filmmaker, director, Kameramann, videographer, cinematographer, DoP, editor and grader based in Berlin, Göteborg and Stockholm, he is open for freelance gigs world-wide - He is a part of Holytropic and Pizza n' Funk film production studios. His experimental short films and dance films are: The Jog, The Wind, Bandaloop, love, Viscera, Dolly Style music video, Places we go, El eterno Presente, Yuki, Die grune lunge, Chimosa, The Wind, Day Zero Project, In Touch, Spit Thunder (Krampfhaft), Incubus, Agishegre, Eau de Gulag, A Ball's Tale, Your Dirty Mind, Le Cut, Passata di Tomata, Cooking with Pizza n' Funk (Porridge salad). Cinematography: Jo Graell, Peter Schaller. TV / Commercial / Ads: Notruf Deutschland Teaser, for MyVideo.de, Notruf Deutschland Episode 1-7, for MyVideo.de, UrbanTV for Universal, Pilates for Young Dancers, for Monique Richards. Design: Goa Contact Festival, In Touch Festival. </span></td>
+  </tr>
+</table>
+<p>&nbsp;</p>
+<script>
+function toggleMenu() {
+    var menu = document.getElementById("mobile-menu");
+    var button = document.getElementById("menu-button");
+    
+    // Toggle the 'active' class
+    menu.classList.toggle("active");
+    
+    // Change ☰ to X when open
+    if (menu.classList.contains("active")) {
+        button.innerHTML = "✕";
+    } else {
+        button.innerHTML = "☰";
+    }
+}
+</script>
+</body>
+</html>

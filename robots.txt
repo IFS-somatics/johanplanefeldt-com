@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+Allow: /ifs.html
+Allow: /ifs-sv.html
+Allow: /PA/
+Allow: /knutjesus/
+Allow: /thebandinies/
+
+# Explicitly point to the Sitemap
+Sitemap: https://johanplanefeldt.com/sitemap.xml
